@@ -1,0 +1,60 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-4);
+}
+
+.imageLink {
+  align-self: center;
+  padding-block-end: var(--space-4);
+}
+
+.image {
+  inline-size: 8.75rem;
+  block-size: 8.75rem;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-block: var(--space-4);
+  border-block-start: 1px solid var(--color-border);
+}
+
+.title {
+  color: var(--color-text);
+  font-weight: var(--font-weight-bold);
+}
+
+.author {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-style: italic;
+}
+
+.title:hover,
+.author:hover {
+  color: var(--color-primary);
+}
+
+.descriptionLabel {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.description {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-style: italic;
+  overflow-wrap: anywhere;
+}
+
+@media (width >= 768px) {
+  .image {
+    inline-size: 10.625rem;
+    block-size: 10.625rem;
+  }
+}

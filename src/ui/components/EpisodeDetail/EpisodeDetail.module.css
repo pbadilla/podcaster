@@ -1,0 +1,42 @@
+.episode {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+.title {
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-tight);
+}
+
+.description {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-style: italic;
+  overflow-wrap: anywhere;
+}
+
+.description :global(p + p) {
+  margin-block-start: var(--space-3);
+}
+
+.description :global(ul),
+.description :global(ol) {
+  padding-inline-start: var(--space-5);
+}
+
+.divider {
+  border: 0;
+  border-block-start: 1px solid var(--color-border);
+}
+
+@media (width >= 768px) {
+  .episode {
+    padding: var(--space-5);
+  }
+
+  .title {
+    font-size: var(--font-size-xl);
+  }
+}

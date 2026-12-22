@@ -1,0 +1,614 @@
+{
+  "feed": {
+    "author": {
+      "name": {
+        "label": "iTunes Store"
+      },
+      "uri": {
+        "label": "http://www.apple.com/itunes/"
+      }
+    },
+    "entry": [
+      {
+        "im:name": {
+          "label": "The Joe Budden Podcast"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/f2/21/fa/f221fabd-017f-5125-633b-f1fe4f39802a/mza_182995249085044287.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/f2/21/fa/f221fabd-017f-5125-633b-f1fe4f39802a/mza_182995249085044287.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/f2/21/fa/f221fabd-017f-5125-633b-f1fe4f39802a/mza_182995249085044287.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Tune into Joe Budden and his friends. Follow along the crazy adventures of these very random friends."
+        },
+        "title": {
+          "label": "The Joe Budden Podcast - The Joe Budden Network"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/the-joe-budden-podcast/id1535809341?uo=2",
+          "attributes": {
+            "im:id": "1535809341"
+          }
+        },
+        "im:artist": {
+          "label": "The Joe Budden Network",
+          "attributes": {
+            "href": "https://podcasts.apple.com/us/artist/the-joe-budden-network/1535844019?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1310",
+            "term": "Music",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music/id1310?uo=2",
+            "label": "Music"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "New Rory & MAL"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/10/a1/37/10a1376f-ec38-93c6-bac0-1fe2667fba54/mza_17497927755659124151.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/10/a1/37/10a1376f-ec38-93c6-bac0-1fe2667fba54/mza_17497927755659124151.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/10/a1/37/10a1376f-ec38-93c6-bac0-1fe2667fba54/mza_17497927755659124151.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "New stories, new laughs, new random hot takes that no one asked for... New Rory & Mal"
+        },
+        "title": {
+          "label": "New Rory & MAL - iHeartPodcasts and The Volume"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/new-rory-mal/id1572182022?uo=2",
+          "attributes": {
+            "im:id": "1572182022"
+          }
+        },
+        "im:artist": {
+          "label": "iHeartPodcasts and The Volume"
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1310",
+            "term": "Music",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music/id1310?uo=2",
+            "label": "Music"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "NPR Music"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d5/51/f3/d551f39b-5155-ba29-e9d6-6325099c751c/mza_16349419746751364369.png/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d5/51/f3/d551f39b-5155-ba29-e9d6-6325099c751c/mza_16349419746751364369.png/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d5/51/f3/d551f39b-5155-ba29-e9d6-6325099c751c/mza_16349419746751364369.png/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Welcome to your all-in-one destination for every NPR Music podcast. We break down the best new albums to hit streaming each week on New Music Friday; we share the latest songs worthy of your playlists on All Songs Considered; there’s off-the-rails conversations (and chisme!) about Latin music on Alt.Latino. The NPR Music channel is your hub for new records, iconic artists and cult heroes, free of algorithms and full of surprises. Support public media by joining NPR+ at plus.npr.org. You’ll get perks for over 25 NPR podcasts, including bonus episodes and sponsor-free listening for NPR Music."
+        },
+        "title": {
+          "label": "NPR Music - NPR"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/npr-music/id79687345?uo=2",
+          "attributes": {
+            "im:id": "79687345"
+          }
+        },
+        "im:artist": {
+          "label": "NPR",
+          "attributes": {
+            "href": "https://podcasts.apple.com/us/artist/npr/125443881?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1310",
+            "term": "Music",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music/id1310?uo=2",
+            "label": "Music"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Song Exploder"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/05/7b/35/057b3588-c74c-0334-d8ef-c6b8166d4afc/mza_12324100546486323942.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/05/7b/35/057b3588-c74c-0334-d8ef-c6b8166d4afc/mza_12324100546486323942.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/05/7b/35/057b3588-c74c-0334-d8ef-c6b8166d4afc/mza_12324100546486323942.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Song Exploder is a podcast where musicians take apart their songs, and piece by piece, tell the story of how they were made. Each episode features an artist discussing a song of theirs, breaking down the sounds and ideas that went into the writing and recording. Hosted and produced by Hrishikesh Hirway."
+        },
+        "title": {
+          "label": "Song Exploder - Hrishikesh Hirway"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/song-exploder/id788236947?uo=2",
+          "attributes": {
+            "im:id": "788236947"
+          }
+        },
+        "im:artist": {
+          "label": "Hrishikesh Hirway",
+          "attributes": {
+            "href": "https://podcasts.apple.com/us/artist/radiotopia/850139119?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1310",
+            "term": "Music",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music/id1310?uo=2",
+            "label": "Music"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "DISGRACELAND"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0d/dc/61/0ddc6188-5abd-0b0e-afff-15579f31ee05/mza_13310814426403836496.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0d/dc/61/0ddc6188-5abd-0b0e-afff-15579f31ee05/mza_13310814426403836496.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0d/dc/61/0ddc6188-5abd-0b0e-afff-15579f31ee05/mza_13310814426403836496.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "DISGRACELAND is an award-winning music and true crime podcast about musicians getting away with murder and behaving very badly. Jerry Lee Lewis's 5th wife? Dead. Sid and Nancy? Both dead. Why? Because musicians are insane, and insane things happen to them.\n\nWhy did we lose Amy Winehouse at 27? Was Debbie Harry really abducted by Ted Bundy as she claims? Is Patti Smith not just the \"Godmother of Punk\", but also the \"Original True Crime Girl\"? What really happened the night of the Jay Z nightclub stabbing? What do the Diddy indictments truly reveal? All these stories and more, on artists from every genre and their true crimes, in our massive 260-plus story archive. The Dead, the Stones, Johnny, Willie, Frank, Kurt, Courtney, Gaga, Lana, Taylor, and too many to name.\n\nDISGRACELAND is music history come to life through audio storytelling as you've never heard it before, with revealing facts: yes, assassins are the real reason the Beatles quit touring—reclaimed myths: no, Mama Cass didn't die from choking on a ham sandwich––and constant reckoning between art and artist––all told through the lens of true crime.\n\nThis is the podcast for the self-proclaimed \"Disgos\", the musically obsessed and the true crime heads; the outsiders, the independent thinkers who know that the best history is the history that gets buried. DISGRACELAND is where host Jake Brennan tells the stories they didn't want told. The kind you'll end up telling someone else. Get ready to uncover hidden truths and buckle up for truly edge-of-your-seat storytelling.\n\nNew, fully scripted, sound-designed episodes are released every Tuesday. Bonus chat-style episodes where Jake responds to voicemails, texts, and emails from Disgos hit on Thursdays, and \"Rewind\" episodes from our archive drop on Sundays.\n\nDISGRACELAND is not a journalistic podcast. It's an entertainment podcast inspired by true events. Certain dialogue and scenes are dramatized, as is common in scripted entertainment based on real stories. Sources and credits for each episode are available at www.disgracelandpod.com.\n\nTo unlock ad-free listening, exclusive content, and connect with your fellow Disgos, go to www.disgracelandpod.com to become an All Access member. \n\nRocka Rolla.\n\n "
+        },
+        "title": {
+          "label": "DISGRACELAND - Exactly Right and iHeartPodcasts"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/disgraceland/id1275172907?uo=2",
+          "attributes": {
+            "im:id": "1275172907"
+          }
+        },
+        "im:artist": {
+          "label": "Exactly Right and iHeartPodcasts"
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1310",
+            "term": "Music",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music/id1310?uo=2",
+            "label": "Music"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "93X Half-Assed Morning Show"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/74/f3/d674f307-a6d7-5959-e578-f80ecaeef098/mza_15023634130690903357.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/74/f3/d674f307-a6d7-5959-e578-f80ecaeef098/mza_15023634130690903357.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/74/f3/d674f307-a6d7-5959-e578-f80ecaeef098/mza_15023634130690903357.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Josh, Nick, Dana & Ashley bring you the 93X Half-Assed Morning Show with your daily dose of stupid news, and Randy Shaver. Sponsored by Standard Heating and Air Conditioning."
+        },
+        "title": {
+          "label": "93X Half-Assed Morning Show - 93X | Cumulus Media Minneapolis | KXXR-FM"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/93x-half-assed-morning-show/id708337036?uo=2",
+          "attributes": {
+            "im:id": "708337036"
+          }
+        },
+        "im:artist": {
+          "label": "93X | Cumulus Media Minneapolis | KXXR-FM"
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1310",
+            "term": "Music",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music/id1310?uo=2",
+            "label": "Music"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "The Ebro, Laura, Rosenberg Show"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/09/c0/34/09c0340f-c0c0-d9f8-0903-384fcb992e68/mza_818068673999857945.jpeg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/09/c0/34/09c0340f-c0c0-d9f8-0903-384fcb992e68/mza_818068673999857945.jpeg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/09/c0/34/09c0340f-c0c0-d9f8-0903-384fcb992e68/mza_818068673999857945.jpeg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "The Ebro, Laura & Rosenberg Show is a cultural commentary platform hosted by Ebro Darden, Laura Stylez, and Peter Rosenberg. Now in a new digital chapter, they continue the conversation on YouTube and across platforms, bringing their signature blend of music, culture, and unfiltered debate to a global audience.\n\n\nStay tuned for latest updates:\n\nX: @theelrshow\n\nTik Tok: @ebrolaurarosenberg"
+        },
+        "title": {
+          "label": "The Ebro, Laura, Rosenberg Show - Ebro, Laura, Rosenberg"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/the-ebro-laura-rosenberg-show/id1861635232?uo=2",
+          "attributes": {
+            "im:id": "1861635232"
+          }
+        },
+        "im:artist": {
+          "label": "Ebro, Laura, Rosenberg"
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1523",
+            "term": "Music Commentary",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music-music-commentary/id1523?uo=2",
+            "label": "Music Commentary"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "A History of Rock Music in 500 Songs"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/88/18/59/881859a5-f344-c249-f4b9-3d9b62add05a/mza_16428964146354887078.png/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/88/18/59/881859a5-f344-c249-f4b9-3d9b62add05a/mza_16428964146354887078.png/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/88/18/59/881859a5-f344-c249-f4b9-3d9b62add05a/mza_16428964146354887078.png/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Andrew Hickey presents a history of rock music from 1938 to 1999, looking at five hundred songs that shaped the genre."
+        },
+        "title": {
+          "label": "A History of Rock Music in 500 Songs - Andrew Hickey"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/a-history-of-rock-music-in-500-songs/id1437402802?uo=2",
+          "attributes": {
+            "im:id": "1437402802"
+          }
+        },
+        "im:artist": {
+          "label": "Andrew Hickey"
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1524",
+            "term": "Music History",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music-music-history/id1524?uo=2",
+            "label": "Music History"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "No Jumper"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4a/44/b9/4a44b957-65d6-6e02-3518-7bc6a426bdb0/mza_9451337480943717626.png/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4a/44/b9/4a44b957-65d6-6e02-3518-7bc6a426bdb0/mza_9451337480943717626.png/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4a/44/b9/4a44b957-65d6-6e02-3518-7bc6a426bdb0/mza_9451337480943717626.png/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "The Coolest Podcast In The World. Hosted by Adam22 Watch these interviews on YouTube right here: https://www.youtube.com/nojumper"
+        },
+        "title": {
+          "label": "No Jumper - No Jumper"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/no-jumper/id1001659715?uo=2",
+          "attributes": {
+            "im:id": "1001659715"
+          }
+        },
+        "im:artist": {
+          "label": "No Jumper"
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1525",
+            "term": "Music Interviews",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music-music-interviews/id1525?uo=2",
+            "label": "Music Interviews"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Broken Record with Rick Rubin, Malcolm Gladwell, Bruce Headlam and Justin Richmond"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/e2/8e/e1e28ee7-c7ed-9a91-dbdf-0bac03b6fa38/mza_12090824434324250279.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/e2/8e/e1e28ee7-c7ed-9a91-dbdf-0bac03b6fa38/mza_12090824434324250279.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/e2/8e/e1e28ee7-c7ed-9a91-dbdf-0bac03b6fa38/mza_12090824434324250279.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Music and storytelling meet on Broken Record, where artists across genres and generations sit down to explore the joy, chaos, and vulnerability of creating—and what it means to devote a life to music. From legendary icons to groundbreaking new voices, each episode captures artists in conversation sharing the inspirations and experiences that shape their craft."
+        },
+        "title": {
+          "label": "Broken Record with Rick Rubin, Malcolm Gladwell, Bruce Headlam and Justin Richmond - Pushkin Industries"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/broken-record-with-rick-rubin-malcolm-gladwell-bruce/id1311004083?uo=2",
+          "attributes": {
+            "im:id": "1311004083"
+          }
+        },
+        "im:artist": {
+          "label": "Pushkin Industries",
+          "attributes": {
+            "href": "https://podcasts.apple.com/us/artist/pushkin-industries/1465988663?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1310",
+            "term": "Music",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music/id1310?uo=2",
+            "label": "Music"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Switched on Pop"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/23/60/d02360bb-d259-0b5a-9a36-191fc0b9ada7/mza_16956768187482662583.jpeg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/23/60/d02360bb-d259-0b5a-9a36-191fc0b9ada7/mza_16956768187482662583.jpeg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/23/60/d02360bb-d259-0b5a-9a36-191fc0b9ada7/mza_16956768187482662583.jpeg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Listen closer to pop music, and hear how it moves us. Hosted by musicologist Nate Sloan & songwriter Charlie Harding. From Vulture and the Vox Media Podcast Network."
+        },
+        "title": {
+          "label": "Switched on Pop - Vulture"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/switched-on-pop/id934552872?uo=2",
+          "attributes": {
+            "im:id": "934552872"
+          }
+        },
+        "im:artist": {
+          "label": "Vulture",
+          "attributes": {
+            "href": "https://podcasts.apple.com/us/artist/vulture/1536636674?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1523",
+            "term": "Music Commentary",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music-music-commentary/id1523?uo=2",
+            "label": "Music Commentary"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Drink Champs"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/34/94/99/34949946-0007-a6a4-b9e2-0693d5235a9e/mza_12206782850158733548.jpg/55x55bb.png",
+            "attributes": {
+              "height": "55"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/34/94/99/34949946-0007-a6a4-b9e2-0693d5235a9e/mza_12206782850158733548.jpg/60x60bb.png",
+            "attributes": {
+              "height": "60"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/34/94/99/34949946-0007-a6a4-b9e2-0693d5235a9e/mza_12206782850158733548.jpg/170x170bb.png",
+            "attributes": {
+              "height": "170"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Legendary Queens rapper-turned show host N.O.R.E. teams up with Miami hip-hop pioneer DJ EFN for a night of boozy conversation and boisterous storytelling. The hosts and guests engage together in fun, light-hearted conversation - looking back at their paths to success, highlighting their lives, friendships, and iconic moments within their career. In this unfiltered series, drinks are flowing and jokes are rolling - take a seat at the table with N.O.R.E & EFN. You Gotta Relax!"
+        },
+        "title": {
+          "label": "Drink Champs - The Black Effect Podcast Network and iHeartPodcasts"
+        },
+        "id": {
+          "label": "https://podcasts.apple.com/us/podcast/drink-champs/id1096830182?uo=2",
+          "attributes": {
+            "im:id": "1096830182"
+          }
+        },
+        "im:artist": {
+          "label": "The Black Effect Podcast Network and iHeartPodcasts",
+          "attributes": {
+            "href": "https://podcasts.apple.com/us/artist/iheartradio/284341002?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "1310",
+            "term": "Music",
+            "scheme": "https://podcasts.apple.com/us/genre/podcasts-music/id1310?uo=2",
+            "label": "Music"
+          }
+        }
+      }
+    ],
+    "title": {
+      "label": "iTunes Store: Top Podcasts in Music"
+    },
+    "id": {
+      "label": "https://itunes.apple.com/us/rss/toppodcasts/limit=100/genre=1310/json"
+    }
+  }
+}

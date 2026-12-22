@@ -1,0 +1,43 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  block-size: calc(100% - var(--podcast-image-size) / 2);
+  margin-block-start: calc(var(--podcast-image-size) / 2);
+  padding: 0 var(--space-3) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  color: var(--color-text);
+  text-align: center;
+  transition:
+    box-shadow var(--duration-fast) var(--easing-standard),
+    transform var(--duration-fast) var(--easing-standard);
+}
+
+.card:hover {
+  color: var(--color-text);
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-2px);
+}
+
+.image {
+  inline-size: var(--podcast-image-size);
+  block-size: var(--podcast-image-size);
+  margin-block: calc(var(--podcast-image-size) / -2) var(--space-3);
+  border-radius: var(--radius-circle);
+  object-fit: cover;
+}
+
+.title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-tight);
+  text-transform: uppercase;
+}
+
+.author {
+  margin-block-start: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}

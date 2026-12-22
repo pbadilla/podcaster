@@ -1,0 +1,10 @@
+.next
+.next-e2e
+node_modules
+coverage
+bun.lock
+next-env.d.ts
+docs
+cypress/screenshots
+cypress/videos
+cypress/fixtures

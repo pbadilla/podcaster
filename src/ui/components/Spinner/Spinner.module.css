@@ -1,0 +1,26 @@
+.spinner {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+}
+
+.dot {
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: var(--radius-circle);
+  background: var(--color-primary);
+  animation: pulse var(--duration-slow) var(--easing-standard) infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.35;
+    transform: scale(0.6);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
