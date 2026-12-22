@@ -1,6 +1,6 @@
 ## What
 
-<!-- One or two sentences. Link the requirement in .specs/ if any (e.g. REQ-HOME-03). -->
+<!-- One or two sentences. -->
 
 ## Why
 

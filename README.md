@@ -95,4 +95,3 @@ core/            Domain: models, repository port, pure use cases
 - **`cypress/`**: end-to-end specs and support files
 - **`scripts/`**: e2e runner and mock iTunes server
 - **`test/`**: unit test fixtures
-- **`.specs/`**: requirements, architecture and acceptance criteria
